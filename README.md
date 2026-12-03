@@ -1,4 +1,4 @@
-# CoMETs — Contrastive Multi-view Embedding for Neural Time Series
+# CoMETs — Contrastive Multimodal Embedding for Neural Time Series
 
 ![SFN Poster](sfn_poster.jpg)
 
