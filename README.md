@@ -1,6 +1,6 @@
 # CoMETs — Contrastive Multi-view Embedding for Neural Time Series
 
-A two-stage framework for learning from simultaneously recorded spike and LFP data. Stage 1 aligns the two modalities contrastively to produce a shared population latent. Stage 2 uses that latent as context to learn per-neuron embeddings — a different decoding target, not behavioral variables but unit identity.
+![SFN Poster](sfn_poster.jpg)
 
 ---
 
